@@ -1,0 +1,4 @@
+각 모델(XGBoost, FiBiNet, CatBoost)은 각 폴더내에 코드 파일과 가중치 파일 등이 들어가있습니다.
+코드 작동시 CSV 파일(xgb.csv, dl.csv, cat.csv)로 저장되며, final_code.ipynb 에서 이 파일을 불러와 통합하면 됩니다.
+
+XGBoost는 L4 학습, CatBoost는 CPU 학습, FiBiNet은 A100으로 학습하였다. (코랩환경)
